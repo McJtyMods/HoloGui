@@ -65,7 +65,7 @@ Build with `./gradlew build` standalone, or `./gradlew :ModHoloGui:build` from M
 The workspace uses the included McJtyLib and The One Probe sources. These ports require McJtyLib **26.2-10.0.3** or newer. Ariente and ArienteWorld also use included HoloGui/Ariente sources. Published Maven artifacts are standalone fallbacks.
 Unpublished port dependencies can be provided with `-Pariente_dependency_repository=<repository URL>`; `-Pgradletools_path=<file>` selects an explicit shared Gradle script.
 
-See the [earlier 26.1.2 port report](../ArienteWorld_neo/PORT_26_1_2.md) for migration history and the tutorial world.
+See the [earlier 26.1.2 port report](../ArienteWorld/PORT_26_1_2.md) for migration history and the tutorial world.
 
 ### Minecraft 26.2 port
 
@@ -81,7 +81,7 @@ McJtyLib 26.2-10.0.3 supplies the model helpers required by these ports. Publish
 McJtyLib, HoloGui and Ariente in that order before distributing the standalone
 companion. Maven fallbacks use the matching 26.2 versions.
 
-From `../Multi_neo`, with Java 25 selected:
+From the workspace root, with Java 25 selected:
 
 ```sh
 ./gradlew :McJtyLib:build :ModHoloGui:build :Ariente:build :ArienteWorld:build :workspace:build
@@ -94,5 +94,5 @@ Minecraft branch. Minecraft 26.2 validation is recorded below.
 
 Workspace and standalone builds, both data generators, ten native GameTests,
 McJtyLib's 11 JUnit tests, the integrated client smoke and the tutorial's camera
-checks pass on 26.2. See the [ArienteWorld validation notes](../ArienteWorld_neo/README.md#minecraft-262-port)
+checks pass on 26.2. See the [ArienteWorld validation notes](../ArienteWorld/README.md#minecraft-262-port)
 for the test scope and playable Tutorial save.
