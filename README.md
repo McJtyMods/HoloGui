@@ -65,4 +65,4 @@ Build with `./gradlew build` standalone, or `./gradlew :ModHoloGui:build` from M
 The workspace uses the included McJtyLib and The One Probe sources. These ports require McJtyLib **26.1.2-10.0.2** or newer. Ariente and ArienteWorld also use included HoloGui/Ariente sources. Published Maven artifacts are standalone fallbacks.
 Unpublished port dependencies can be provided with `-Pariente_dependency_repository=<repository URL>`; `-Pgradletools_path=<file>` selects an explicit shared Gradle script.
 
-See the [26.1.2 port report](../ArienteWorld_neo/PORT_26_1_2.md) for migration details, validation and the tutorial world.
+See the [26.1.2 port report](../ArienteWorld/PORT_26_1_2.md) for migration details, validation and the tutorial world.
