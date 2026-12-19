@@ -64,7 +64,7 @@ hidden sliders and text entries unavailable to server interaction handlers.
 
 Targets Minecraft 26.2 with Java 25, on local branch `26.2_fabric`.
 Build with `./gradlew build` in this checkout, or `./gradlew :ModHoloGui:build`
-from the sibling `Multi_fabric` workspace. Included McJtyLib, TOP, HoloGui and
+from the parent workspace. Included McJtyLib, TOP, HoloGui and
 Ariente checkouts are used in compilation and development runs. Isolated builds
 need matching Fabric Maven artifacts; `-Pgradletools_path=<file>` selects an
 explicit shared build script.
