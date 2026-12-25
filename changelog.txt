@@ -1,2 +1,5 @@
+26.1.2-3.0.1:
+- Fix a dedicated server crash when clicking a hologram with a text field, including Ariente's Warper.
+
 26.1.2-3.0.0:
 - Ported to Minecraft 26.1.2 on NeoForge.

@@ -3,6 +3,7 @@ package mcjty.hologui.gui;
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
 import mcjty.hologui.api.components.ITextEntry;
 import mcjty.hologui.network.PacketTextEntry;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.gui.components.MultiLineEditBox;
@@ -28,6 +29,11 @@ public class TextEntryScreen extends Screen {
         guiId = holo.getGuiId();
         tag = holo.getTag();
         draft = field.getText();
+    }
+
+    // Keep the Screen type out of HoloTextEntry so dedicated servers can verify the component.
+    public static void open(HoloGuiEntity holo, ITextEntry field) {
+        Minecraft.getInstance().setScreen(new TextEntryScreen(holo, field));
     }
 
     @Override
